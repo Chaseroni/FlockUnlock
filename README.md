@@ -1,0 +1,31 @@
+# 🐑 “Flock!” Unlock! 🐑
+
+### Unofficial FPS unlock mod for the 2009 Windows game *Flock!*
+
+## 📖 Description
+
+In *Flock!* for Windows, the original game only allowed for 30 FPS, with no option to change the framerate cap. This mod addresses that issue by modifying the game data itself.
+
+- Changes only the `maxfps` setting inside `GameData.fpk`. A backup is saved as `GameData.fpk.bak`.
+- V-Sync is determined by your graphics driver. If enabled, the framerate stays capped.
+- High framerates may affect game speed or physics. The mod is largely untested outside of the intro stages. Use at your own risk.
+
+## 💻 Windows
+
+**Install:** Extract into the game folder (Steam: **Manage > Browse local files**), then double-click `Install.bat`.
+
+**Uninstall:** Double-click `Uninstall.bat`.
+
+## 🐧 Linux / Steam Deck / Bazzite
+
+Extract into the game folder, open a terminal there, then run:
+
+```bash
+python3 flock_fps.py           # Installer, asks for max FPS
+python3 flock_fps.py restore   # Uninstaller
+```
+
+## 🙌 Credits
+
+- Original game developed by Proper Games and published by Capcom
+- FPS modification created by Chase Armstrong
