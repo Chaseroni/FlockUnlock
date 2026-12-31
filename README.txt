@@ -1,36 +1,30 @@
-<h1 align="center">🐑 “Flock!” Unlock! 🐑</h1>
+"Flock!" Unlock!
+(Unofficial FPS unlock mod for the 2009 Windows game "Flock!" by Capcom)
 
-<h3 align="center">An unofficial FPS unlock mod for <i>Flock!</i> (2009, Windows)</h3>
+Description:
+In "Flock!" for Windows, the original game only allowed for 30 FPS with no option to change the framerate cap, this mod addresses that issue by modifying the gamedata itself.
 
----
+Changes only the maxfps setting inside GameData.fpk. A backup is saved as GameData.fpk.bak. 
+V-Sync is determined by your graphics driver if enabled, the framerate stays capped.
+High framerates may affect game speed or physics. Mod is largely untested outside of the intro stages. Use at your own risk.
 
-The original game is limited to 30 FPS with no option to change it. This mod lets you choose your own limit by setting `maxfps` inside `GameData.fpk`. A backup is saved as `GameData.fpk.bak`.
+Windows:
 
-## 🛠️ Installation
+Install:   Extract into the game folder (Steam: Manage > Browse local files),
+           then double-click Install.bat.
 
-First, extract the mod into the game folder (in Steam: **Manage → Browse local files**).
+Uninstall: Double-click Uninstall.bat.
 
-| Platform | Install | Uninstall |
-| --- | --- | --- |
-| 🪟 Windows | Double-click `Install.bat` | Double-click `Uninstall.bat` |
-| 🐧 Linux / Steam Deck / Bazzite | `python3 flock_fps.py` | `python3 flock_fps.py restore` |
 
-The installer asks for your max FPS.
 
-## ⚠️ Notes
+Linux / Steam Deck / Bazzite:
 
-- If the framerate stays capped, check that V-Sync is off in your graphics driver. On Linux, try this Steam launch option:
+  Extract into the game folder, open a terminal there, then run:
 
-  ```
-  DXVK_CONFIG="d3d9.presentInterval = 0" %command%
-  ```
+      python3 flock_fps.py           (Installer, asks for max FPS)
+      python3 flock_fps.py restore   (Uninstaller)
 
-- High framerates may affect game speed or physics.
-- Largely untested beyond the intro stages. Use at your own risk.
+Credits:
+Original game created by Capcom
 
-## 🙌 Credits
-
-- **Game:** developed by Proper Games, published by Capcom
-- **Mod:** Chase Armstrong
-
-Fan project, not affiliated with or endorsed by Capcom or Proper Games. No game files are included.
+FPS Modification created by Chase Armstrong
