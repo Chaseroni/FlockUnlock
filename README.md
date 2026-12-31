@@ -1,6 +1,9 @@
 # 🐑 “Flock!” Unlock! 🐑
 
 ### Unofficial FPS unlock mod for the 2009 Windows game *Flock!*
+*This is a fan project and is not affiliated with or endorsed by Capcom or Proper Games.*
+
+**No game files are included. You need your own copy of *Flock!***
 
 ## 📖 Description
 
