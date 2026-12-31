@@ -1,30 +1,51 @@
-"Flock!" Unlock!
-(Unofficial FPS unlock mod for the 2009 Windows game "Flock!" by Capcom)
+# 🐑 “Flock!” Unlock!
 
-Description:
-In "Flock!" for Windows, the original game only allowed for 30 FPS with no option to change the framerate cap, this mod addresses that issue by modifying the gamedata itself.
+**An unofficial FPS unlock mod for the 2009 Windows game *Flock!***
 
-Changes only the maxfps setting inside GameData.fpk. A backup is saved as GameData.fpk.bak. 
-V-Sync is determined by your graphics driver if enabled, the framerate stays capped.
-High framerates may affect game speed or physics. Mod is largely untested outside of the intro stages. Use at your own risk.
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)
+![Status](https://img.shields.io/badge/status-experimental-orange)
 
-Windows:
+The original Windows release of *Flock!* is limited to 30 FPS, with no option to change the cap. This mod addresses that by setting a `maxfps` value in the game’s data, and lets you choose the limit.
 
-Install:   Extract into the game folder (Steam: Manage > Browse local files),
-           then double-click Install.bat.
+## ✨ What it does
 
-Uninstall: Double-click Uninstall.bat.
+- Changes only the `maxfps` setting inside `GameData.fpk`
+- Saves a backup as `GameData.fpk.bak`
+- Includes an uninstaller
+- Contains no game files, so you need your own copy of *Flock!*
 
+## 🪟 Windows
 
+**Install**
 
-Linux / Steam Deck / Bazzite:
+1. Extract the mod into the game folder (Steam: **Manage → Browse local files**).
+2. Double-click `Install.bat` and enter your max FPS.
 
-  Extract into the game folder, open a terminal there, then run:
+**Uninstall:** double-click `Uninstall.bat`.
 
-      python3 flock_fps.py           (Installer, asks for max FPS)
-      python3 flock_fps.py restore   (Uninstaller)
+> If you see “access denied”, run the file as administrator.
 
-Credits:
-Original game created by Capcom
+## 🐧 Linux / Steam Deck / Bazzite
 
-FPS Modification created by Chase Armstrong
+Extract the mod into the game folder, open a terminal there, then run:
+
+```bash
+python3 flock_fps.py           # install (asks for max FPS)
+python3 flock_fps.py restore   # uninstall
+```
+
+## ⚠️ Known limitations
+
+- **V-Sync:** if it’s enabled in your graphics driver, the framerate stays capped. On Linux, you can try this Steam launch option:
+  ```
+  DXVK_CONFIG="d3d9.presentInterval = 0" %command%
+  ```
+- **Game speed:** high framerates may affect game speed or physics.
+- **Testing:** the mod is largely untested outside the intro stages. Use at your own risk.
+
+## 🙌 Credits
+
+- **Original game:** developed by Proper Games, published by Capcom
+- **FPS mod:** Chase Armstrong
+
+*This is a fan project and is not affiliated with or endorsed by Capcom or Proper Games.*
