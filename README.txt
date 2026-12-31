@@ -1,51 +1,36 @@
-# 🐑 “Flock!” Unlock!
+<h1 align="center">🐑 “Flock!” Unlock! 🐑</h1>
 
-**An unofficial FPS unlock mod for the 2009 Windows game *Flock!***
+<h3 align="center">An unofficial FPS unlock mod for <i>Flock!</i> (2009, Windows)</h3>
 
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)
-![Status](https://img.shields.io/badge/status-experimental-orange)
+---
 
-The original Windows release of *Flock!* is limited to 30 FPS, with no option to change the cap. This mod addresses that by setting a `maxfps` value in the game’s data, and lets you choose the limit.
+The original game is limited to 30 FPS with no option to change it. This mod lets you choose your own limit by setting `maxfps` inside `GameData.fpk`. A backup is saved as `GameData.fpk.bak`.
 
-## ✨ What it does
+## 🛠️ Installation
 
-- Changes only the `maxfps` setting inside `GameData.fpk`
-- Saves a backup as `GameData.fpk.bak`
-- Includes an uninstaller
-- Contains no game files, so you need your own copy of *Flock!*
+First, extract the mod into the game folder (in Steam: **Manage → Browse local files**).
 
-## 🪟 Windows
+| Platform | Install | Uninstall |
+| --- | --- | --- |
+| 🪟 Windows | Double-click `Install.bat` | Double-click `Uninstall.bat` |
+| 🐧 Linux / Steam Deck / Bazzite | `python3 flock_fps.py` | `python3 flock_fps.py restore` |
 
-**Install**
+The installer asks for your max FPS.
 
-1. Extract the mod into the game folder (Steam: **Manage → Browse local files**).
-2. Double-click `Install.bat` and enter your max FPS.
+## ⚠️ Notes
 
-**Uninstall:** double-click `Uninstall.bat`.
+- If the framerate stays capped, check that V-Sync is off in your graphics driver. On Linux, try this Steam launch option:
 
-> If you see “access denied”, run the file as administrator.
-
-## 🐧 Linux / Steam Deck / Bazzite
-
-Extract the mod into the game folder, open a terminal there, then run:
-
-```bash
-python3 flock_fps.py           # install (asks for max FPS)
-python3 flock_fps.py restore   # uninstall
-```
-
-## ⚠️ Known limitations
-
-- **V-Sync:** if it’s enabled in your graphics driver, the framerate stays capped. On Linux, you can try this Steam launch option:
   ```
   DXVK_CONFIG="d3d9.presentInterval = 0" %command%
   ```
-- **Game speed:** high framerates may affect game speed or physics.
-- **Testing:** the mod is largely untested outside the intro stages. Use at your own risk.
+
+- High framerates may affect game speed or physics.
+- Largely untested beyond the intro stages. Use at your own risk.
 
 ## 🙌 Credits
 
-- **Original game:** developed by Proper Games, published by Capcom
-- **FPS mod:** Chase Armstrong
+- **Game:** developed by Proper Games, published by Capcom
+- **Mod:** Chase Armstrong
 
-*This is a fan project and is not affiliated with or endorsed by Capcom or Proper Games.*
+Fan project, not affiliated with or endorsed by Capcom or Proper Games. No game files are included.
